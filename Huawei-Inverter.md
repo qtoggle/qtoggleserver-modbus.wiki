@@ -19,66 +19,77 @@ peripherals = [
                 address = 32016
                 length = 1
                 value_fmt = ">h"
+                writable = false
             }
             "pv_current1" = {
                 modbus_type = holding_register
                 address = 32017
                 length = 1
                 value_fmt = ">h"
+                writable = false
             }
             "pv_voltage2" = {
                 modbus_type = holding_register
                 address = 32020
                 length = 1
                 value_fmt = ">h"
+                writable = false
             }
             "pv_current2" = {
                 modbus_type = holding_register
                 address = 32021
                 length = 1
                 value_fmt = ">h"
+                writable = false
             }
             "pv_power" = {
                 modbus_type = holding_register
                 address = 32064
                 length = 2
                 value_fmt = ">i"
+                writable = false
             }
             "grid_voltage" = {
                 modbus_type = holding_register
                 address = 32066
                 length = 1
                 value_fmt = ">H"
+                writable = false
             }
             "grid_current" = {
                 modbus_type = holding_register
                 address = 32072
                 length = 2
                 value_fmt = ">i"
+                writable = false
             }
             "active_power" = {
                 modbus_type = holding_register
                 address = 32080
                 length = 2
                 value_fmt = ">i"
+                writable = false
             }
             "reactive_power" = {
                 modbus_type = holding_register
                 address = 32082
                 length = 2
                 value_fmt = ">i"
+                writable = false
             }
             "power_factor" = {
                 modbus_type = holding_register
                 address = 32084
                 length = 1
                 value_fmt = ">h"
+                writable = false
             }
             "grid_frequency" = {
                 modbus_type = holding_register
                 address = 32085
                 length = 1
                 value_fmt = ">h"
+                writable = false
             }
         }
     }

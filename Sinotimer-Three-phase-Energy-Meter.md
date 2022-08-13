@@ -110,13 +110,13 @@ peripherals = [
                 length = 2
                 value_fmt = ">f"
             }
-            "active_energy" = {
+            "consumed_active_energy" = {
                 modbus_type = input_register
                 address = 0x0100
                 length = 2
                 value_fmt = ">f"
             }
-            "reactive_energy" = {
+            "consumed_reactive_energy" = {
                 modbus_type = input_register
                 address = 0x0400
                 length = 2

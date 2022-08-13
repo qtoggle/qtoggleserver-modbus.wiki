@@ -12,7 +12,7 @@ peripherals = [
         serial_bytesize = 8
         serial_parity = N
         ports = {
-            "total_energy" = {
+            "total_active_energy" = {
                 modbus_type = holding_register
                 address = 0x0000
                 length = 2
@@ -25,14 +25,14 @@ peripherals = [
                 length = 1
                 writable = false
             }
-            "consumed_energy" = {
+            "consumed_active_energy" = {
                 modbus_type = holding_register
                 address = 0x000A
                 length = 2
                 value_fmt = ">I"
                 writable = false
             }
-            "exported_energy" = {
+            "exported_active_energy" = {
                 modbus_type = holding_register
                 address = 0x0008
                 length = 2

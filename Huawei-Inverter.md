@@ -14,25 +14,25 @@ peripherals = [
         timeout = 5
         initial_delay = 5
         ports = {
-            "pv1_voltage" = {
+            "pv_voltage1" = {
                 modbus_type = holding_register
                 address = 32016
                 length = 1
                 value_fmt = ">h"
             }
-            "pv1_current" = {
+            "pv_current1" = {
                 modbus_type = holding_register
                 address = 32017
                 length = 1
                 value_fmt = ">h"
             }
-            "pv2_voltage" = {
+            "pv_voltage2" = {
                 modbus_type = holding_register
                 address = 32020
                 length = 1
                 value_fmt = ">h"
             }
-            "pv2_current" = {
+            "pv_current2" = {
                 modbus_type = holding_register
                 address = 32021
                 length = 1
@@ -104,25 +104,25 @@ peripherals = [
         timeout = 5
         initial_delay = 5
         ports = {
-            "pv1_voltage" = {
+            "pv_voltage1" = {
                 modbus_type = holding_register
                 address = 32016
                 length = 1
                 value_fmt = ">h"
             }
-            "pv1_current" = {
+            "pv_current1" = {
                 modbus_type = holding_register
                 address = 32017
                 length = 1
                 value_fmt = ">h"
             }
-            "pv2_voltage" = {
+            "pv_voltage2" = {
                 modbus_type = holding_register
                 address = 32020
                 length = 1
                 value_fmt = ">h"
             }
-            "pv2_current" = {
+            "pv_current2" = {
                 modbus_type = holding_register
                 address = 32021
                 length = 1
@@ -134,37 +134,37 @@ peripherals = [
                 length = 2
                 value_fmt = ">i"
             }
-            "grid1_voltage" = {
+            "grid_voltage1" = {
                 modbus_type = holding_register
                 address = 32069
                 length = 1
                 value_fmt = ">H"
             }
-            "grid2_voltage" = {
+            "grid_voltage2" = {
                 modbus_type = holding_register
                 address = 32070
                 length = 1
                 value_fmt = ">H"
             }
-            "grid3_voltage" = {
+            "grid_voltage3" = {
                 modbus_type = holding_register
                 address = 32071
                 length = 1
                 value_fmt = ">H"
             }
-            "grid1_current" = {
+            "grid_current1" = {
                 modbus_type = holding_register
                 address = 32072
                 length = 2
                 value_fmt = ">i"
             }
-            "grid2_current" = {
+            "grid_current2" = {
                 modbus_type = holding_register
                 address = 32074
                 length = 2
                 value_fmt = ">i"
             }
-            "grid3_current" = {
+            "grid_current3" = {
                 modbus_type = holding_register
                 address = 32076
                 length = 2

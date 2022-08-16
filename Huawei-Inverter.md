@@ -30,14 +30,14 @@ peripherals = [
             }
             "pv_voltage2" = {
                 modbus_type = holding_register
-                address = 32020
+                address = 32018
                 length = 1
                 value_fmt = ">h"
                 writable = false
             }
             "pv_current2" = {
                 modbus_type = holding_register
-                address = 32021
+                address = 32019
                 length = 1
                 value_fmt = ">h"
                 writable = false
